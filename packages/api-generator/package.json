@@ -6,8 +6,8 @@
   "main": "src/index.js",
   "scripts": {
     "debug": "babel-node inspect src/index.js",
-    "dev": "node src/index.js",
-    "build": "node src/export.js",
+    "dev": "node init && node src/index.js",
+    "build": "node init && node src/export.js",
     "lint": "eslint --ext .js src -f codeframe --max-warnings 0",
     "lint:fix": "yarn lint --fix"
   },
